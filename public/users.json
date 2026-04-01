@@ -1,0 +1,5 @@
+[
+  { "id": 1, "name": "Ravi Kumar", "email": "ravi@email.com", "phone": "9876543210" },
+  { "id": 2, "name": "Priya Sharma", "email": "priya@email.com", "phone": "9123456789" },
+  { "id": 3, "name": "Arjun", "email": "arjun@email.com", "phone": "9988776655" }
+]
